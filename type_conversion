@@ -1,0 +1,54 @@
+# Type Conversion in Python
+
+# --------------------------
+# Implicit Type Conversion
+# --------------------------
+print("=== Implicit Type Conversion ===")
+a = 5         # int
+b = 3.2       # float
+
+# Python automatically converts 'a' to float before addition
+result = a + b
+print("Result (a + b):", result)
+print("Type of result:", type(result))  # Output: <class 'float'>
+
+# --------------------------
+# Explicit Type Conversion
+# --------------------------
+print("\n=== Explicit Type Conversion ===")
+
+# String to int
+str_num = "100"
+int_num = int(str_num)  # Convert string to integer
+print("Converted '100' to int:", int_num)
+
+# Float to int
+float_val = 10.75
+int_val = int(float_val)  # Removes decimal part
+print("Converted 10.75 to int:", int_val)
+
+# Int to string
+num = 123
+str_val = str(num)
+print("Converted 123 to string:", str_val)
+print("Type of str_val:", type(str_val))
+
+# Int to float
+num = 50
+float_num = float(num)
+print("Converted 50 to float:", float_num)
+
+# Bool to int
+bool_val = True
+int_from_bool = int(bool_val)
+print("Converted True to int:", int_from_bool)  # Output: 1
+
+# String to float
+str_float = "45.67"
+converted_float = float(str_float)
+print("Converted '45.67' to float:", converted_float)
+
+# Invalid conversion (uncomment to see error)
+# invalid_str = "hello"
+# print(int(invalid_str))  # ValueError
+
